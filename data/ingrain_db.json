@@ -1,0 +1,522 @@
+{
+  "admin": {
+    "email": "kiran@ingrainarchitects.com",
+    "salt": "3a852b80e70dc7c698f2d7c1ace73fea",
+    "hash": "6b596bb6cd22f57313aa148306830873b2ca0aaa702cb1782d44e78e0c5e36141f5fd8262b01475855c46868c7c1d14c72adcc67846cea07d1e3ea8acfc82dba",
+    "updatedAt": "2026-10-11T08:31:24.898Z"
+  },
+  "sessions": {
+    "a8f5dbda61864ae3c94332b2f7f0e5214e558d89d968226a8ef59dc2ab1dff91": {
+      "email": "kiran@ingrainarchitects.com",
+      "createdAt": 1791707496020,
+      "expiresAt": 1791793896020
+    },
+    "8de764d3a9032bcc56a5bde211b108076628bfae8983ab009ca0f7ab90e64e77": {
+      "email": "kiran@ingrainarchitects.com",
+      "createdAt": 1791707502438,
+      "expiresAt": 1791793902438
+    },
+    "ea7d44d8b4d3b2371c59a4cc3e244c336b38ee03c69c66be0e5eccba983f54d4": {
+      "email": "kiran@ingrainarchitects.com",
+      "createdAt": 1791715521663,
+      "expiresAt": 1791801921683
+    },
+    "9975381b61789a6b6e810330fed661bb3649955df660e690ba4767fe2b2762cb": {
+      "email": "kiran@ingrainarchitects.com",
+      "createdAt": 1791715528877,
+      "expiresAt": 1791801928898
+    },
+    "71b9cf4f5875b74b8cbecdb7e49d7e98de0c04659f4584f5ad877317fb17e604": {
+      "email": "kiran@ingrainarchitects.com",
+      "createdAt": 1792522773364,
+      "expiresAt": 1792609173419
+    }
+  },
+  "vendors": [
+    {
+      "id": "ING-2026-1001",
+      "createdAt": "2026-03-24T10:15:00.000Z",
+      "updatedAt": "2026-03-25T14:30:00.000Z",
+      "status": "Approved",
+      "usedByIngrainBefore": true,
+      "companyName": "Vertex Structural Engineering Consultants LLP",
+      "tradeName": "Vertex Structural",
+      "businessType": "Limited Liability Partnership (LLP)",
+      "yearEstablished": 2011,
+      "website": "https://vertexstructural.example.com",
+      "gstin": "27AABCV8942K1Z9",
+      "panNumber": "AABCV8942K",
+      "annualTurnover": "₹10 Crores – ₹25 Crores",
+      "workforceCount": "31 – 75 Professionals",
+      "headOfficeAddress": {
+        "street": "601 Peninsula Spire, Lower Parel West",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400013",
+        "country": "India"
+      },
+      "categories": [
+        "Structural Engineering & Detailing",
+        "Geotechnical, Soil Testing & Foundation",
+        "BIM Modeling & 3D Architectural Visualization"
+      ],
+      "primaryCategory": "Structural Engineering & Detailing",
+      "otherSpecialization": "Post-tensioned slabs & deep basement retention design",
+      "certifications": [
+        "ISO 9001:2015",
+        "Indian Concrete Institute Fellow",
+        "IIT Bombay Empanelled"
+      ],
+      "operatingRegions": [
+        "Mumbai Metropolitan Region (MMR)",
+        "Pune & Western Maharashtra",
+        "Goa & Konkan Belt"
+      ],
+      "branchOffices": "Branch office in Shivajinagar, Pune with 18 engineers",
+      "contacts": [
+        {
+          "id": "c1",
+          "name": "Er. Rajeshwar Kulkarni",
+          "designation": "Managing Director & Principal Consultant",
+          "email": "rajeshwar@vertexstructural.example.com",
+          "phone": "+91 98201 44521",
+          "isPrimary": true
+        },
+        {
+          "id": "c2",
+          "name": "Pooja Bhatt",
+          "designation": "Head of Business Development",
+          "email": "pooja.b@vertexstructural.example.com",
+          "phone": "+91 98202 88410",
+          "isPrimary": false
+        }
+      ],
+      "clients": [
+        {
+          "id": "cl1",
+          "clientName": "Oberoi Realty",
+          "relationshipDuration": "7 Years",
+          "keyProjectsSummary": "Structural design peer review for 3 residential high-rise towers"
+        },
+        {
+          "id": "cl2",
+          "clientName": "Lodha Group",
+          "relationshipDuration": "5 Years",
+          "keyProjectsSummary": "Full structural detailing for luxury enclave in Thane"
+        }
+      ],
+      "projects": [
+        {
+          "id": "p1",
+          "projectName": "The Solitaire Towers (2 x 48 Floors)",
+          "clientName": "Oberoi Realty",
+          "sector": "Luxury High-Rise Residential",
+          "location": "Worli, Mumbai",
+          "scaleArea": "1,250,000 sq.ft",
+          "yearCompleted": "2025",
+          "scopeOfWork": "Comprehensive Structural Design & Seismic Analysis",
+          "approxValueBracket": "₹10 Cr+ Consultancy",
+          "status": "Completed"
+        },
+        {
+          "id": "p2",
+          "projectName": "Elysium Business Park",
+          "clientName": "K Raheja Corp",
+          "sector": "Commercial IT Park & Corporate Offices",
+          "location": "Kharadi, Pune",
+          "scaleArea": "850,000 sq.ft",
+          "yearCompleted": "2026",
+          "scopeOfWork": "Composite steel-concrete framed structure engineering",
+          "approxValueBracket": "₹5 Cr – ₹10 Cr",
+          "status": "Ongoing"
+        }
+      ],
+      "documents": [
+        {
+          "id": "d1",
+          "name": "Vertex_Corporate_Profile_2026.pdf",
+          "category": "Company Profile",
+          "fileSize": "4.8 MB",
+          "fileType": "application/pdf",
+          "uploadedAt": "2026-03-24T10:15:00.000Z",
+          "url": "#"
+        },
+        {
+          "id": "d2",
+          "name": "Structural_Track_Record_Projects.pdf",
+          "category": "Portfolio / Lookbook",
+          "fileSize": "12.4 MB",
+          "fileType": "application/pdf",
+          "uploadedAt": "2026-03-24T10:15:00.000Z",
+          "url": "#"
+        },
+        {
+          "id": "d3",
+          "name": "GST_Vertex_Certificate.pdf",
+          "category": "GST Certificate",
+          "fileSize": "650 KB",
+          "fileType": "application/pdf",
+          "uploadedAt": "2026-03-24T10:15:00.000Z",
+          "url": "#"
+        }
+      ],
+      "internalNotes": "Top-tier structural engineering team. Highly competent in high-rise seismic analysis. Recommended for Worli Skyline Tower B.",
+      "internalRating": 5,
+      "projectShortlists": [
+        "Worli Skyline Tower B (Residential)",
+        "Bandra Kurla Complex Grade-A Office Hub"
+      ],
+      "reviewedBy": "kiran@ingrainarchitects.com",
+      "reviewedAt": "2026-03-25T14:30:00.000Z"
+    },
+    {
+      "id": "ING-2026-1002",
+      "createdAt": "2026-03-26T11:40:00.000Z",
+      "updatedAt": "2026-10-20T18:59:33.419Z",
+      "status": "Pending Review",
+      "companyName": "AeroTherm MEP Engineering Solutions Pvt Ltd",
+      "tradeName": "AeroTherm Systems",
+      "businessType": "Private Limited Company",
+      "yearEstablished": 2016,
+      "website": "https://aerotherm-mep.example.com",
+      "gstin": "27AALCA3419M1ZV",
+      "panNumber": "AALCA3419M",
+      "annualTurnover": "₹25 Crores – ₹100 Crores",
+      "workforceCount": "76 – 200 Professionals",
+      "headOfficeAddress": {
+        "street": "12th Floor, Godrej Coliseum, Sion East",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400022",
+        "country": "India"
+      },
+      "categories": [
+        "MEP / HVAC Services (Mechanical, Electrical, Plumbing)",
+        "Fire, Life Safety & Disaster Preparedness",
+        "Automation, BMS & Smart Building Systems",
+        "Public Health Engineering & Water Treatment (STP/WTP)"
+      ],
+      "primaryCategory": "MEP / HVAC Services (Mechanical, Electrical, Plumbing)",
+      "otherSpecialization": "Central Chiller Plants & Energy Recovery Ventilation",
+      "certifications": [
+        "ASHRAE Golden Member",
+        "NFPA Certified",
+        "ISO 14001:2015"
+      ],
+      "operatingRegions": [
+        "Mumbai Metropolitan Region (MMR)",
+        "Pune & Western Maharashtra",
+        "Delhi NCR & Northern Region",
+        "Pan-India Operations"
+      ],
+      "branchOffices": "Bangalore & Gurgaon regional liaison branches",
+      "contacts": [
+        {
+          "id": "c3",
+          "name": "Sunil V. Menon",
+          "designation": "Director – MEP Services",
+          "email": "sunil.menon@aerotherm-mep.example.com",
+          "phone": "+91 99308 12389",
+          "isPrimary": true
+        }
+      ],
+      "clients": [
+        {
+          "id": "cl3",
+          "clientName": "Prestige Group",
+          "relationshipDuration": "4 Years",
+          "keyProjectsSummary": "Integrated MEP design and IBMS for commercial tower"
+        }
+      ],
+      "projects": [
+        {
+          "id": "p3",
+          "projectName": "Prestige Tech Pacific (2.1M sq.ft)",
+          "clientName": "Prestige Group",
+          "sector": "Commercial IT Park & Corporate Offices",
+          "location": "Whitefield, Bengaluru",
+          "scaleArea": "2,100,000 sq.ft",
+          "yearCompleted": "2025",
+          "scopeOfWork": "Complete MEP, IBMS, Fire Protection, STP Design",
+          "approxValueBracket": "₹10 Cr+ Consultancy",
+          "status": "Completed"
+        }
+      ],
+      "documents": [
+        {
+          "id": "d4",
+          "name": "AeroTherm_MEP_Brochure_2026.pdf",
+          "category": "Company Profile",
+          "fileSize": "6.2 MB",
+          "fileType": "application/pdf",
+          "uploadedAt": "2026-03-26T11:40:00.000Z",
+          "url": "#"
+        }
+      ],
+      "internalNotes": "Strong track record in high-density commercial IT parks. Pending verification of fire NOC credentials.",
+      "internalRating": 4,
+      "projectShortlists": [],
+      "usedByIngrainBefore": false
+    },
+    {
+      "id": "ING-2026-1003",
+      "createdAt": "2026-03-27T09:20:00.000Z",
+      "updatedAt": "2026-03-27T09:20:00.000Z",
+      "status": "Pending Review",
+      "companyName": "Terra Verde Landscape Architects & Ecologists",
+      "tradeName": "Terra Verde Studio",
+      "businessType": "Partnership Firm",
+      "yearEstablished": 2018,
+      "website": "https://terraverde-studio.example.com",
+      "gstin": "27AALFT6721R1ZK",
+      "panNumber": "AALFT6721R",
+      "annualTurnover": "₹2 Crores – ₹10 Crores",
+      "workforceCount": "11 – 30 Professionals",
+      "headOfficeAddress": {
+        "street": "402 Lotus Grandeur, Veera Desai Road, Andheri West",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400053",
+        "country": "India"
+      },
+      "categories": [
+        "Landscape Architecture & Horticulture",
+        "Environmental & Green Building (LEED / IGBC / GRIHA)"
+      ],
+      "primaryCategory": "Landscape Architecture & Horticulture",
+      "otherSpecialization": "Native endemic biodiversity landscape and rainwater swales",
+      "certifications": [
+        "ISOLA Certified",
+        "IGBC AP Accredited"
+      ],
+      "operatingRegions": [
+        "Mumbai Metropolitan Region (MMR)",
+        "Goa & Konkan Belt",
+        "Bengaluru & Karnataka"
+      ],
+      "branchOffices": "Satellite studio in Porvorim, North Goa",
+      "contacts": [
+        {
+          "id": "c4",
+          "name": "Meera Deshpande",
+          "designation": "Principal Landscape Architect",
+          "email": "meera@terraverde-studio.example.com",
+          "phone": "+91 98205 77112",
+          "isPrimary": true
+        }
+      ],
+      "clients": [
+        {
+          "id": "cl4",
+          "clientName": "Taj Hotels & Resorts",
+          "relationshipDuration": "3 Years",
+          "keyProjectsSummary": "Eco-resort landscape masterplan"
+        }
+      ],
+      "projects": [
+        {
+          "id": "p4",
+          "projectName": "Amara Beachfront Villas & Wellness Retreat",
+          "clientName": "SaffronStays / Private Hospitality",
+          "sector": "Hospitality, Luxury Resorts & Spas",
+          "location": "Mandwa / Alibaug",
+          "scaleArea": "12 Acres",
+          "yearCompleted": "2024",
+          "scopeOfWork": "Master Landscape, Native Coastal Plantation, Infinity Pools",
+          "approxValueBracket": "₹2 Cr – ₹5 Cr",
+          "status": "Completed"
+        }
+      ],
+      "documents": [
+        {
+          "id": "d5",
+          "name": "TerraVerde_Landscape_Folio_2026.pdf",
+          "category": "Portfolio / Lookbook",
+          "fileSize": "15.6 MB",
+          "fileType": "application/pdf",
+          "uploadedAt": "2026-03-27T09:20:00.000Z",
+          "url": "#"
+        }
+      ],
+      "internalNotes": "Exceptional visual aesthetic for luxury residential and hospitality. Perfect fit for Alibaug Private Oceanfront Estate.",
+      "internalRating": 5,
+      "projectShortlists": [
+        "Alibaug Private Oceanfront Estate",
+        "Goa Heritage Boutique Resort"
+      ]
+    },
+    {
+      "id": "ING-2026-1004",
+      "createdAt": "2026-03-28T16:05:00.000Z",
+      "updatedAt": "2026-03-29T10:10:00.000Z",
+      "status": "Under Review",
+      "companyName": "GlazeTech Enclosure Systems & Façade Engineering",
+      "tradeName": "GlazeTech Facades",
+      "businessType": "Private Limited Company",
+      "yearEstablished": 2014,
+      "website": "https://glazetech-facades.example.com",
+      "gstin": "24AABCG9104E1Z3",
+      "panNumber": "AABCG9104E",
+      "annualTurnover": "₹25 Crores – ₹100 Crores",
+      "workforceCount": "76 – 200 Professionals",
+      "headOfficeAddress": {
+        "street": "Plot 48, GIDC Industrial Estate, Makarpura",
+        "city": "Vadodara",
+        "state": "Gujarat",
+        "pincode": "390010",
+        "country": "India"
+      },
+      "categories": [
+        "Façade Engineering & Fenestration",
+        "Acoustic & AV System Engineering",
+        "Architectural Lighting Design"
+      ],
+      "primaryCategory": "Façade Engineering & Fenestration",
+      "otherSpecialization": "Unitized double-skin curtain walls & kinetic dynamic louvers",
+      "certifications": [
+        "CWCT Testing Certified",
+        "ISO 9001:2015"
+      ],
+      "operatingRegions": [
+        "Ahmedabad & Gujarat",
+        "Mumbai Metropolitan Region (MMR)",
+        "Delhi NCR & Northern Region",
+        "Pan-India Operations"
+      ],
+      "branchOffices": "Project office in BKC, Mumbai",
+      "contacts": [
+        {
+          "id": "c5",
+          "name": "Hitesh Patel",
+          "designation": "Technical Director",
+          "email": "hitesh@glazetech-facades.example.com",
+          "phone": "+91 97274 55001",
+          "isPrimary": true
+        }
+      ],
+      "clients": [
+        {
+          "id": "cl5",
+          "clientName": "Adani Realty",
+          "relationshipDuration": "6 Years",
+          "keyProjectsSummary": "Commercial headquarters unitized glazing envelope"
+        }
+      ],
+      "projects": [
+        {
+          "id": "p5",
+          "projectName": "Inspire BKC Facade Package",
+          "clientName": "Adani Realty",
+          "sector": "Commercial IT Park & Corporate Offices",
+          "location": "Bandra Kurla Complex, Mumbai",
+          "scaleArea": "45,000 sq.m facade",
+          "yearCompleted": "2025",
+          "scopeOfWork": "Facade Engineering, BMU System Design, Thermal Simulation",
+          "approxValueBracket": "₹10 Cr+ Consultancy",
+          "status": "Completed"
+        }
+      ],
+      "documents": [
+        {
+          "id": "d6",
+          "name": "GlazeTech_Facade_Engineering_Credentials.pdf",
+          "category": "Company Profile",
+          "fileSize": "8.4 MB",
+          "fileType": "application/pdf",
+          "uploadedAt": "2026-03-28T16:05:00.000Z",
+          "url": "#"
+        }
+      ],
+      "internalNotes": "Extensive wind tunnel testing and thermal performance simulation capabilities. Waiting on sample mock-up inspection.",
+      "internalRating": 4,
+      "projectShortlists": [
+        "Bandra Kurla Complex Grade-A Office Hub"
+      ]
+    },
+    {
+      "id": "ING-2026-1005",
+      "createdAt": "2026-03-29T14:45:00.000Z",
+      "updatedAt": "2026-03-29T14:45:00.000Z",
+      "status": "Pending Review",
+      "companyName": "Lumina Arch Lighting Studios",
+      "tradeName": "Lumina Design",
+      "businessType": "Sole Proprietorship",
+      "yearEstablished": 2020,
+      "website": "https://lumina-arch.example.com",
+      "gstin": "27AALPL2201D1Z8",
+      "panNumber": "AALPL2201D",
+      "annualTurnover": "₹50 Lakhs – ₹2 Crores",
+      "workforceCount": "1 – 10 Professionals",
+      "headOfficeAddress": {
+        "street": "18 Studio Lane, Mathuradas Mill Compound, Lower Parel",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400013",
+        "country": "India"
+      },
+      "categories": [
+        "Architectural Lighting Design",
+        "Interior Architecture & FF&E"
+      ],
+      "primaryCategory": "Architectural Lighting Design",
+      "otherSpecialization": "Bespoke optical architectural illumination & circadian lighting",
+      "certifications": [
+        "IALD Professional Member"
+      ],
+      "operatingRegions": [
+        "Mumbai Metropolitan Region (MMR)",
+        "Pune & Western Maharashtra",
+        "Goa & Konkan Belt"
+      ],
+      "branchOffices": "None",
+      "contacts": [
+        {
+          "id": "c6",
+          "name": "Ananya Singhania",
+          "designation": "Principal Lighting Designer",
+          "email": "ananya@lumina-arch.example.com",
+          "phone": "+91 98200 99441",
+          "isPrimary": true
+        }
+      ],
+      "clients": [
+        {
+          "id": "cl6",
+          "clientName": "Sabyasachi Flagship Stores",
+          "relationshipDuration": "2 Years",
+          "keyProjectsSummary": "Heritage gallery lighting and high-CRI retail fixtures"
+        }
+      ],
+      "projects": [
+        {
+          "id": "p6",
+          "projectName": "Boutique Heritage Villa & Art Gallery",
+          "clientName": "Private Patron",
+          "sector": "Cultural & Public Infrastructure",
+          "location": "Kala Ghoda, Mumbai",
+          "scaleArea": "14,000 sq.ft",
+          "yearCompleted": "2025",
+          "scopeOfWork": "Museum grade 98+ CRI museum lighting and exterior façade illumination",
+          "approxValueBracket": "₹50 Lakhs – ₹2 Crores",
+          "status": "Completed"
+        }
+      ],
+      "documents": [
+        {
+          "id": "d7",
+          "name": "Lumina_Studio_Lookbook_2026.pdf",
+          "category": "Portfolio / Lookbook",
+          "fileSize": "18.2 MB",
+          "fileType": "application/pdf",
+          "uploadedAt": "2026-03-29T14:45:00.000Z",
+          "url": "#"
+        }
+      ],
+      "internalNotes": "Very strong portfolio in luxury retail and residential lighting. Recommended for high-end boutique projects.",
+      "internalRating": 4,
+      "projectShortlists": [
+        "Alibaug Private Oceanfront Estate"
+      ]
+    }
+  ]
+}

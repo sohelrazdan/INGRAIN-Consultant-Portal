@@ -1,0 +1,6 @@
+{
+  "name": "INGRAIN – Consultant Registration Portal",
+  "description": "Register your consultancy with INGRAIN. Share your professional expertise, client credentials, and company profile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
